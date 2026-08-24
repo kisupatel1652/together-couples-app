@@ -1,0 +1,1 @@
+export default function Call(){return <main style={{padding:24,maxWidth:700,margin:'auto',fontFamily:'system-ui'}}><p>📹 VIDEO DATE</p><h1>Private video call</h1><p>The production call layer should be connected here using authenticated room tokens and a WebRTC provider such as LiveKit. Do not expose provider secrets in the browser.</p></main>}

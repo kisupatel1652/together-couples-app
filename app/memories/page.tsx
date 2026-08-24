@@ -1,0 +1,1 @@
+export default function Memories(){return <main style={{padding:24,maxWidth:700,margin:'auto',fontFamily:'system-ui'}}><p>✨ YOUR MEMORIES</p><h1>Our little moments</h1><p>This screen is ready for private Supabase-backed memories. Photos should be stored in private Storage with access controlled by couple membership.</p></main>}
